@@ -42,7 +42,6 @@ def lzw(data):
     codes.append(dictionary[phrase])
     result = bytearray()
 
-    # ��� ���� �� 12 ��� �������� �� ����.
     for i in range(0, len(codes) - 1, 2):
         pair = (codes[i] << 12) | codes[i + 1]
         result.extend(pair.to_bytes(3, "big"))
