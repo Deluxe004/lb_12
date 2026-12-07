@@ -3,12 +3,14 @@ import math
 from collections import Counter
 from pathlib import Path
 
+FOLDER = Path(__file__).resolve().parent
+
 FILES = {
-    "TXT": r"C:\Users\akmal\Downloads\master_and_margo.txt",
-    "PY": r"C:\Users\akmal\Desktop\информатика\pythonProject6\1.py",
-    "CSV": r"C:\Users\akmal\Downloads\submission.csv",
-    "LOG": r"C:\Users\akmal\Downloads\system.log",
-    "BMP": r"C:\Users\akmal\Downloads\6eaa3da92f7e0b6df710c11808e35b89.bmp",
+    "TXT": FOLDER / "data" / "master_and_margo.txt",
+    "PY": FOLDER / "data" / "1.py",
+    "CSV": FOLDER / "data" / "submission.csv",
+    "LOG": FOLDER / "data" / "system.log",
+    "BMP": FOLDER / "data" / "6eaa3da92f7e0b6df710c11808e35b89.bmp",
 }
 
 STATIC_DICTIONARIES = {
@@ -17,7 +19,6 @@ STATIC_DICTIONARIES = {
     "LOG": (b"WARNING", b"ERROR", b"INFO", b"DEBUG"),
 }
 
-FOLDER = Path(__file__).resolve().parent
 MAX_CODES = 4096
 
 #LZW
